@@ -1,1 +1,1 @@
-**XaliVote** — [Repository](https://github.com/Xalitoria/xali-vote) · [README](https://github.com/Xalitoria/xali-vote/blob/main/README.md) · [Issues](https://github.com/Xalitoria/xali-vote/issues)
+Documentation has moved to **[wiki.xalitoria.com/xali-vote/](https://wiki.xalitoria.com/xali-vote/)** · [All Xalitoria Docs](https://wiki.xalitoria.com/)

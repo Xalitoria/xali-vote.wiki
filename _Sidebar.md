@@ -1,23 +1,12 @@
-### Getting Started
+**XaliVote**
 
-* [Home](Home)
-* [Installation](Installation)
-* [Configuration](Configuration)
+Docs moved to [wiki.xalitoria.com](https://wiki.xalitoria.com/xali-vote/).
 
-### Features & Setup
-
-* [Rewards and Parties](Rewards-and-Parties)
-* [Network Setup](Network-Setup)
-
-### Reference
-
-* [Commands and Permissions](Commands-and-Permissions)
-* [Placeholders](Placeholders)
-* [Troubleshooting](Troubleshooting)
-
-### Links
-
-* [Repository](https://github.com/Xalitoria/xali-vote)
-* [README](https://github.com/Xalitoria/xali-vote/blob/main/README.md)
-* [Releases](https://github.com/Xalitoria/xali-vote/releases)
-* [Issues](https://github.com/Xalitoria/xali-vote/issues)
+- [Overview](https://wiki.xalitoria.com/xali-vote/)
+- [Installation](https://wiki.xalitoria.com/xali-vote/installation/)
+- [Configuration](https://wiki.xalitoria.com/xali-vote/configuration/)
+- [Rewards and Parties](https://wiki.xalitoria.com/xali-vote/rewards-and-parties/)
+- [Network Setup](https://wiki.xalitoria.com/xali-vote/network-setup/)
+- [Commands and Permissions](https://wiki.xalitoria.com/xali-vote/commands-and-permissions/)
+- [Placeholders](https://wiki.xalitoria.com/xali-vote/placeholders/)
+- [Troubleshooting](https://wiki.xalitoria.com/xali-vote/troubleshooting/)
